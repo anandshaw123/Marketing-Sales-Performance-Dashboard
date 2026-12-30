@@ -4,7 +4,7 @@
 
 
 
-<img width="1536" height="1024" alt="" />
+<img width="1536" height="1024" alt="Marketing Sales Performance Image.png" />
 
 
 
