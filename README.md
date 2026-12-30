@@ -4,7 +4,7 @@
 
 
 
-<img width="1536" height="1024" alt="Marketing Sales Performance Image.png" />
+<img width="1536" height="1024" alt="[Marketing Sales Performance Image.png](https://github.com/anandshaw123/-marketing-sales-performance-dashboard/blob/bf5af3c347b4da5b780a82bc290fca04f17896c9/Marketing%20Sales%20Performance%20Image.png)" />
 
 
 
