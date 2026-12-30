@@ -4,8 +4,6 @@
 
 
 
-<img width="1536" height="1024" alt="(https://github.com/anandshaw123/-marketing-sales-performance-dashboard/blob/bf5af3c347b4da5b780a82bc290fca04f17896c9/Marketing%20Sales%20Performance%20Image.png)" />
-
 
 
 
