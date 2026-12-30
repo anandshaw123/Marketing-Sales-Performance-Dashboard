@@ -97,11 +97,11 @@ Optimize decision-making by identifying the most profitable sales channels and s
 
 
 
-## Project Presentation
+<!-- ## Project Presentation
 Pending...
 
 ### Slides
-`The detailed presentation slides for this project can be found`
+`The detailed presentation slides for this project can be found` -->
 
 
 ## 🧠 Project Learnings
